@@ -1,2 +1,2 @@
-print("hello git")
+print("hello from feature A")
 print("Login feature added")
